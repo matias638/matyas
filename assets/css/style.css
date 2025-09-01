@@ -1,0 +1,145 @@
+/*Generales*/
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Lato", sans-serif;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.active {
+    color: #d9832e;
+}
+.boton{
+    padding: 10px 20px;
+    border: 2px solid #d9832e;
+}
+
+.boton-light {
+    background-color: white;
+    color: #d9832e;
+}
+
+.boton-dark {
+    background-color: #d9832e;
+    color: white;
+}
+
+img {
+    width: 100%;
+}
+
+a {
+    text-decoration: none;
+}
+
+h1 {
+    font-size: 60px;
+}
+
+h2 {
+    font-size: 40px;
+    text-transform: uppercase;
+}
+
+.contenedor {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 20px;
+
+}
+
+.subtitulo {
+    font-size: 30px;
+}
+
+.subtitle {
+    text-transform: uppercase;
+    font-weight: 300;
+}
+
+#sobre-mi,
+#servicios,
+#testimonios {
+    background-color: #eaedf2;
+}
+
+/* header */
+.header {
+    padding-top: 20 px;
+    padding-bottom: 20 px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.header nav {
+    display: flex;
+    align-items: center;
+}
+
+.header nav ul {
+ *   display: flex;
+    list-style-type: none;
+    column-gap: 15px;
+}
+
+.header nav ul li a {
+    color: black;
+}
+
+/* hero */
+.hero {
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+
+}
+.hero > div{ 
+    width: 50%;
+}
+.hero .text-hero span{
+    font-weight: 600;
+}
+
+.hero .text-hero div{
+    margin-top: 30px;
+    display: flex;
+    gap: 20px;
+}
+
+/*sobre-mi*/
+
+#sobre-mi > div{
+    display: flex;
+}
+#sobre-mi > div .sobremi-img{
+    width: 40%;
+    padding: 15px;
+    background-color: white;
+    border-radius: 5px;
+}
+#sobre-mi > div .sobremi-text{
+    width: 60%;
+    padding-left: 50px;
+}
+
+#sobre-mi div div .social-icons i {
+    font-size: 20px;
+    color: white;
+    background-color: #d9832e;
+}
+
+/*footer*/
